@@ -37,6 +37,11 @@
           "iosAppId": "ca-app-pub-xxxxxxxxxxxxxxxx~zzzzzzzzzz"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f3d1dda8-bbaf-4423-bac7-77110e3ca240"
+      }
+    }
   }
 }
